@@ -1,0 +1,4 @@
+-- Count the lies.
+-- Count the truth.
+-- Seven paths are false.
+-- Three are real.
